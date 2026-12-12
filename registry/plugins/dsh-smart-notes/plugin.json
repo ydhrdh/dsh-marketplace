@@ -1,0 +1,36 @@
+{
+  "id": "dsh-smart-notes",
+  "name": "DSH Smart Notes",
+  "version": "0.1.0",
+  "description": "Local-first smart notes for DeepSeek Harness: capture links and files, extract readable content, create source-backed summaries, and connect knowledge with wikilinks, relations, graphs, and project tips.",
+  "author": {
+    "name": "brungcm",
+    "url": "https://github.com/brungcm"
+  },
+  "license": "MIT",
+  "category": "tools",
+  "tags": [
+    "notes",
+    "knowledge",
+    "memory",
+    "summaries",
+    "web-ui"
+  ],
+  "compatibility": {
+    "dsh": ">=0.2.2-rc.5",
+    "platforms": [
+      "linux"
+    ]
+  },
+  "install": {
+    "target": "git",
+    "spec": "github:brungcm/dsh-smart-notes",
+    "command": "dsh plugin --profile {profile} add github:brungcm/dsh-smart-notes"
+  },
+  "verified": false,
+  "maintainers": [
+    "brungcm"
+  ],
+  "repository": "https://github.com/brungcm/dsh-smart-notes",
+  "docs": "https://github.com/brungcm/dsh-smart-notes#readme"
+}
